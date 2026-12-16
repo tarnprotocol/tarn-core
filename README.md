@@ -57,4 +57,3 @@ Core settlement and staking contracts (`C2CEscrow.sol`, `UnifiedPaymentVerifier.
 - **Security Disclosures:** `security@tarnprotocol.com`
 - **General & Partnerships:** `founder@tarnprotocol.com`
 - **Website:** https://tarnprotocol.com
-
